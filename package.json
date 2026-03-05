@@ -1,0 +1,10 @@
+{
+    "name": "klaxon-assets",
+    "private": true,
+    "devDependencies": {
+        "sass": "^1.77.0"
+    },
+    "scripts": {
+        "build:css": "sass assets/scss/custom.scss public/assets/css/app.css"
+    }
+}

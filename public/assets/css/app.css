@@ -1,0 +1,33 @@
+:root{
+    --klaxon-light:#f1f8fc;
+    --klaxon-blue:#0074c7;
+    --klaxon-blue-dark:#00497c;
+    --klaxon-dark:#384050;
+    --klaxon-red:#cd2c2e;
+    --klaxon-green:#82b864;
+}
+
+body{ background: var(--klaxon-light); }
+
+.klaxon-bar{
+    border:2px solid #222;
+    border-radius:16px;
+    background:rgba(255,255,255,.65);
+    min-height:54px;
+}
+
+.table-dark{ background: var(--klaxon-dark) !important; }
+
+.btn-dark{
+    background: var(--klaxon-dark);
+    border-color: var(--klaxon-dark);
+}
+
+.btn-secondary{
+    background: rgba(56,64,80,.7);
+    border-color: rgba(56,64,80,.7);
+}
+
+.alert-success{ border-left:6px solid var(--klaxon-green); }
+.alert-danger{ border-left:6px solid var(--klaxon-red); }
+.alert-warning{ border-left:6px solid var(--klaxon-blue); }
